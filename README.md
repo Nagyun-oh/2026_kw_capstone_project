@@ -1,4 +1,4 @@
-# 웹 서버 보안 아키텍처 설계 및 구현
+# WAF·AI 이중 탐지 기반 웹 보안 아키텍처 설계 및 구현
 
 ## 프로젝트 소개
 
@@ -20,7 +20,7 @@
 
 ## 시스템 아키텍처
 
-<img src="docs/images/ArchitecureImg.png" alt="시스템 아키텍처" width="800" height="400">
+<img src="docs/images/architecure_recent.png" alt="시스템 아키텍처" width="800" height="400">
 
 ## 기술 스택
 
