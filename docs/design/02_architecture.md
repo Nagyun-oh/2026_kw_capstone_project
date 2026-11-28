@@ -25,7 +25,7 @@ flowchart LR
     WAF -->|"10초 주기: GET 스냅샷, POST 적용 보고"| BE
 ```
 
-기존 그림 [ArchitecureImg.png](../images/ArchitecureImg.png)은 같은 흐름에 CI/CD(GitHub Actions → ECR → SSM)를 더해 보여 준다. 그 그림에는 호스트 Nginx와 블랙리스트 동기화 경로가 빠져 있다.
+기존 그림 [architecure_recent.png](../images/architecure_recent.png)은 같은 흐름에 CI/CD(GitHub Actions → ECR → SSM)를 더해 보여 준다. 그 그림에는 호스트 Nginx와 블랙리스트 동기화 경로가 빠져 있다.
 
 ## 2. 구성 요소
 
